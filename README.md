@@ -72,18 +72,11 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anshhh14&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshhh14&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=A78BFA" />
-
-<br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=anshhh14&theme=radical&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA" />
 
 </div>
 
 ---
-
-
 
 ## 🌱 Open Source & Projects
 
@@ -94,9 +87,17 @@
 
 ---
 
+## 📈 Contribution Graph
 
+<div align="center">
 
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anshhh14&theme=react-dark&hide_border=true&bg_color=0d1117&color=A78BFA&line=A78BFA&point=ffffff" width="100%" />
 
+</div>
+
+---
+
+<div align="center">
 
 ### 💬 Quote
 
@@ -111,3 +112,6 @@
 
 <br/>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
+
+</div>
